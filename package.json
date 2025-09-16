@@ -1,0 +1,17 @@
+{
+  "name": "rpg-pokemon-console",
+  "version": "1.0.0",
+  "description": "Simulador de batallas por turnos estilo pokemon en consola (Node.js)",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "asciify-image": "^0.1.10",
+    "chalk": "^4.1.2",
+    "inquirer": "^8.2.7",
+    "uuid": "^9.0.0"
+  },
+  "author": "Tu Nombre",
+  "license": "MIT"
+}
